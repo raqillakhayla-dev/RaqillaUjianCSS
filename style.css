@@ -1,0 +1,106 @@
+.navbar{
+Position:flex;
+Top:0;
+width:100%;
+Height:60px;
+Background: #F19CBB;
+Color:white;
+Display:flex;
+Align-items: center;
+Padding: 0 25px;
+Box-sizing:border-box;
+Justify-content: center;
+}
+
+.nav-links{
+List-style:none;
+Display:flex;
+Gap:25px;
+}
+
+.nav-links li a{
+Color: #D58A94;
+Padding:10px 20px;
+Text-decoration:none;
+Font-size: 18px;
+Transition:0.3s;
+Background-color:white;
+Font-weight:bold;
+Border-radius:5px
+}
+
+content{
+Padding: 80px 20px;
+}
+
+.logo{
+Margin-right:auto;
+Color: white;
+Padding:20px;
+Font-size:20px;
+Font-weight:bold;
+Margin-right:auto;
+Text-shadow:0 0 7px #fff, 0 0 10px #fff, 0 0 21px #ff00de;
+background-color: #D58A94;
+border-radius: 50%;
+padding: 10px;
+}
+
+.logo a{
+Text-decoration:none;
+Color:white;
+}
+
+section{
+Background-color: pink;
+Color:white;
+Text-align:center;
+Padding:100px 20px;
+}
+
+.link-hero{
+Background-color: white;
+Color: #007bff;
+Padding: 10px 20px;
+Text-decoration:none;
+Font-weight: bold;
+Border-radius:5px;
+}
+
+.link-hero:hover {
+Background-color: #D58A94;
+Color:white;
+}
+
+.about-me{
+Background-color:#FEFAF5;
+Padding: 70px;
+Border-radius: 30px;
+Color:#E070A2;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+img{
+Widht:50%;
+Height:50%;
+Border-radius: 50%;
+
+}
+
+a {
+Display: inline-block;
+Background-color:#D58A94;
+Color: white;
+Padding: 10px 0px;
+Border-radius: 15px;
+Margin-top: 10px;
+Text-decoration: none;
+} 
+
+.akun{
+Background-color:#FEFAF5;
+Padding: 70px;
+Border-radius: 30px;
+Color:#E070A2;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
